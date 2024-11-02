@@ -1,4 +1,4 @@
-All configuration is done in the four configuration files under `config/_default/`. The URL and site title can be set in `hugo.yaml`. All other parameters are set in `params.yaml`.
+All configuration is done in the two configuration files under `config/_default/`. The URL and site title can be set in `hugo.yaml`. All other parameters are set in `params.yaml`.
 
 ## hugo.yaml
 The `hugo.yaml` file holds the main configuration for the theme. Here you can set the `baseURL` and the `title`. The `baseURL` is important to set correctly as the css won't be loaded correctly otherwise.
